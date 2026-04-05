@@ -1,16 +1,37 @@
-# React + Vite
+# 🔐 VisionCrypt
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A cybersecurity toolkit focused on **image steganography, OSINT, and threat analysis**.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+👉 
+https://visioncrypt.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ⚡ Features
+- Hide data inside images  
+- Detect hidden messages (Stego Scanner)  
+- EXIF metadata analysis  
+- Password generator  
+- OSINT username tracking  
+- URL threat detection *(coming soon)*  
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
+- Frontend: HTML/CSS/JS  
+- Backend: Node.js / Python  
+- Deployment: Vercel  
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🎯 Vision
+Build a smart system to **hide, detect, and prevent cyber threats using data analysis and steganography**.
+
+---
+
+## 👨‍💻 Author
+Ashish Chavanke  
+
+---
+
+## ⚠️ Disclaimer
+For educational purposes only.
